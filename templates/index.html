@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attendance</title>
+</head>
+<body>
+  <h1>Mark Attendance</h1>
+  <form method="POST" action="/submit">
+    Name: <input type="text" name="name" required><br>
+    Status: 
+    <select name="status">
+      <option>Present</option>
+      <option>Absent</option>
+    </select><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <br>
+  <a href="/view">View Attendance</a>
+</body>
+</html>
